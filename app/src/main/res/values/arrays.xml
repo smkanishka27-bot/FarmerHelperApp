@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="crop_types">
+        <item>Rice</item>
+        <item>Wheat</item>
+        <item>Maize</item>
+        <item>Sugarcane</item>
+        <item>Cotton</item>
+        <item>Groundnut</item>
+        <item>Tomato</item>
+        <item>Banana</item>
+    </string-array>
+
+    <string-array name="soil_types">
+        <item>Clay Soil</item>
+        <item>Sandy Soil</item>
+        <item>Loamy Soil</item>
+        <item>Black Soil</item>
+        <item>Red Soil</item>
+    </string-array>
+
+    <string-array name="seasons">
+        <item>Summer</item>
+        <item>Winter</item>
+        <item>Monsoon</item>
+    </string-array>
+
+</resources>
